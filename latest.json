@@ -2,20 +2,13 @@
   "appName": "GateBill",
   "changes": [
     "Maintenance and stability update",
-    "Security hardening round: encrypted credentials, key separation, HttpOnly cookie sessions, CSP report-only, role-based read access, separation of duties",
-    "Stored credentials (SMTP, WhatsApp, SMS, Telegram, ProRadius, 2FA secrets, subscription and supplier passwords) are encrypted at rest; existing values are migrated automatically at startup",
-    "Separate keys for staff tokens, portal tokens, stored data and receipt links, derived from the one secret (HKDF); old data and old receipt links keep working",
-    "Sign-in sessions use HttpOnly SameSite=Strict cookies with CSRF protection for the web app and the customer portal; tokens are no longer kept in browser storage",
-    "Content-Security-Policy added in report-only mode (CSP_MODE=enforce to enforce); Google fonts are now self-hosted",
-    "Role-based read access: list endpoints return a reduced view to users without the matching permission; integration settings are hidden from non-admins",
-    "Optional separation of duties for approvals (workflow_separation_of_duties setting)",
-    "Removed the setup password probe value 5381; added scripts/reset_first_run.ps1 for first-run testing"
+    "Update test release: verifies the signed update download and install"
   ],
-  "downloadUrl": "https://github.com/virusworld/GateBill-Releases/releases/download/v1.1.5/GateBill.exe",
-  "highlights": "Security hardening round: encrypted credentials, key separation, HttpOnly cookie sessions, CSP report-only, role-based read access, separation of duties",
+  "downloadUrl": "https://github.com/virusworld/GateBill-Releases/releases/download/v1.1.6/GateBill.exe",
+  "highlights": "Update test release: verifies the signed update download and install",
   "releaseDate": "2026-12-04",
-  "sha256": "a4c019f82e9373685da4ff373c713f0df035657f1fbaf8fc4945570c6ff1bb69",
-  "signature": "+UDGbKGXjwTZ2o3ys0DMwrFq2C36i9dt+z05uMqrTK4KDHQYE0iSOH1LbPRKrKGgvkYbE8uXHTw7x7bw1qDyCg==",
+  "sha256": "3424d25d110f895f8eb72a5e87c86b8678c18d3727365f6a651c30f7a9b76e82",
+  "signature": "2z4IWzDuVauN7lLu/6fxEDaRLwQCLlxuC84OuISugZ4YPzFnlTLYYnJVelI0RFvLMFCNYT/gFW/4nmP0hYeACQ==",
   "size": 53377024,
-  "version": "1.1.5"
+  "version": "1.1.6"
 }
