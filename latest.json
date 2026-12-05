@@ -2,13 +2,21 @@
   "appName": "GateBill",
   "changes": [
     "Maintenance and stability update",
-    "Update test release: verifies the signed update download and install"
+    "SAS4 integration and multi-source Direct Migration, customer Sessions, Live graph and Traffic sections, and a Compare with Radius page with one-way fixes",
+    "SAS4 suppliers now show their live wallet, version and connection status, and Test Connection and Sync Balance work for them",
+    "Direct Migration chooses its source from the supplier (PROradius or SAS4); the SAS4 users and profiles import through the same importer, and the old PROradius routes keep working",
+    "Internet Suppliers banner can switch between linked suppliers; the PROradius version label no longer picks up a SAS4 version",
+    "Customer page: Sessions (PROradius and SAS4), Live graph (PROradius, reads every 2 seconds only while open) and Traffic (SAS4, daily and monthly)",
+    "New Compare with Radius page (super admin): lists accounts that differ or exist on one side only, and copies chosen expiry, status, plan, name and phone values from the radius into GateBill; it never writes to the radius",
+    "Nightly compare (optional, per supplier): after 02:00 it compares and sends a Telegram alert to the Alerts chat only when new differences appear; it changes nothing",
+    "Push queue (optional, off by default, PROradius): customer name, phone and address edits are sent to the radius with retry; new subscriptions wait for your approval before an account is created; the queue and its switches are on the Compare page",
+    "SAS4 renewal sync: when the supplier\u0027s renewal-sync switch is on, a GateBill renewal also renews the SAS4 account (wallet checked first, safe to retry)"
   ],
-  "downloadUrl": "https://github.com/virusworld/GateBill-Releases/releases/download/v1.1.6/GateBill.exe",
-  "highlights": "Update test release: verifies the signed update download and install",
-  "releaseDate": "2026-12-04",
-  "sha256": "3424d25d110f895f8eb72a5e87c86b8678c18d3727365f6a651c30f7a9b76e82",
-  "signature": "2z4IWzDuVauN7lLu/6fxEDaRLwQCLlxuC84OuISugZ4YPzFnlTLYYnJVelI0RFvLMFCNYT/gFW/4nmP0hYeACQ==",
-  "size": 53377024,
-  "version": "1.1.6"
+  "downloadUrl": "https://github.com/virusworld/GateBill-Releases/releases/download/v1.1.8/GateBill.exe",
+  "highlights": "SAS4 integration and multi-source Direct Migration, customer Sessions, Live graph and Traffic sections, and a Compare with Radius page with one-way fixes",
+  "releaseDate": "2026-12-05",
+  "sha256": "2b7ef3bc5aff5f3b85d4894068e86a39ce5d4e6c36e690cb966db12c8f431085",
+  "signature": "uKmfiLClmrOSBEwgD2JAAJgeawuqwK3XeCGFERPsIpFhUMGLziIJmOdZ9nREFKRYS6E+VIwgA8rC6ohyH7ZsDA==",
+  "size": 53735936,
+  "version": "1.1.8"
 }
