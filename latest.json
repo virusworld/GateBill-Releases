@@ -2,26 +2,18 @@
   "appName": "GateBill",
   "changes": [
     "Maintenance and stability update",
-    "SAS4 integration, a Radius Migration tab, a rebuilt first-run setup wizard, customer Sessions, Live graph and Traffic, and a Compare with Radius page",
-    "SAS4 suppliers now show their live wallet, version and connection status, and Test Connection and Sync Balance work for them",
-    "Direct Migration chooses its source from the supplier (PROradius or SAS4); the SAS4 users and profiles import through the same importer, and the old PROradius routes keep working",
-    "Internet Suppliers banner can switch between linked suppliers; the PROradius version label no longer picks up a SAS4 version",
-    "Customer page: Sessions (PROradius and SAS4), Live graph (PROradius, reads every 2 seconds only while open) and Traffic (SAS4, daily and monthly)",
-    "New Compare with Radius page (super admin): lists accounts that differ or exist on one side only, and copies chosen expiry, status, plan, name and phone values from the radius into GateBill; it never writes to the radius",
-    "Nightly compare (optional, per supplier): after 02:00 it compares and sends a Telegram alert to the Alerts chat only when new differences appear; it changes nothing",
-    "Push queue (optional, off by default, PROradius): customer name, phone and address edits are sent to the radius with retry; new subscriptions wait for your approval before an account is created; the queue and its switches are on the Compare page",
-    "SAS4 renewal sync: when the supplier\u0027s renewal-sync switch is on, a GateBill renewal also renews the SAS4 account (wallet checked first, safe to retry)",
+    "Rebuilt first-run setup wizard, Radius Migration tab, and allowing a local supplier address from the screen",
     "First-run setup is now a 6-step wizard: PostgreSQL connection test, database creation, company details, Super Admin account, currencies and safes, then install; the seed no longer creates a Super Admin",
     "The setup page is never cached by the app\u0027s service worker, so it always opens on a fresh install",
     "Admin Tools \u003e Import / Export has a Radius Migration tab with a card per radius server (PROradius, SAS4); future radius types are added there",
     "Internet Suppliers: when a connection test is refused for a local address (for example a SAS4 server on 10.0.0.x) a Super Admin can allow that one address from the screen, no restart; it is also saved to .env",
     "Live traffic guide for SAS4 with a MikroTik (PPPoE interface naming) added under Planning"
   ],
-  "downloadUrl": "https://github.com/virusworld/GateBill-Releases/releases/download/v1.1.8/GateBill.exe",
-  "highlights": "SAS4 integration, a Radius Migration tab, a rebuilt first-run setup wizard, customer Sessions, Live graph and Traffic, and a Compare with Radius page",
+  "downloadUrl": "https://github.com/virusworld/GateBill-Releases/releases/download/v1.1.9/GateBill.exe",
+  "highlights": "Rebuilt first-run setup wizard, Radius Migration tab, and allowing a local supplier address from the screen",
   "releaseDate": "2026-12-06",
-  "sha256": "4c833e0eff1cd3c9afc28388740115b66c37e66fb52f39f7cc7fec76542260df",
-  "signature": "jXQBLdnqMuyp6Ry3DJOMECVkkgwFp9r/0uzdO/nTzjL1PKvOQkP896IYbDqMtp+IB+EyfGfcdhdi67qrv/YVCQ==",
+  "sha256": "effee128527aea0686739c6d8396115d7fd861b1dab01c6eb44149e78acd1b1b",
+  "signature": "2GFnMFd7EMN1BDeCUK/ifrI0RQLoxjc24unMep/Fhxp91Ivbawjds6xMOTcGopO/GCRUQIbcU07i1scqNSfkBw==",
   "size": 53893120,
-  "version": "1.1.8"
+  "version": "1.1.9"
 }
