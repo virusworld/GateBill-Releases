@@ -2,18 +2,23 @@
   "appName": "GateBill",
   "changes": [
     "Maintenance and stability update",
-    "Rebuilt first-run setup wizard, Radius Migration tab, and allowing a local supplier address from the screen",
+    "Rebuilt first-run setup, Radius Migration tab, 12 new security-audit checks with a real certificate check, and the Security tab token lifetimes now obeyed",
     "First-run setup is now a 6-step wizard: PostgreSQL connection test, database creation, company details, Super Admin account, currencies and safes, then install; the seed no longer creates a Super Admin",
     "The setup page is never cached by the app\u0027s service worker, so it always opens on a fresh install",
     "Admin Tools \u003e Import / Export has a Radius Migration tab with a card per radius server (PROradius, SAS4); future radius types are added there",
     "Internet Suppliers: when a connection test is refused for a local address (for example a SAS4 server on 10.0.0.x) a Super Admin can allow that one address from the screen, no restart; it is also saved to .env",
-    "Live traffic guide for SAS4 with a MikroTik (PPPoE interface naming) added under Planning"
+    "Live traffic guide for SAS4 with a MikroTik (PPPoE interface naming) added under Planning",
+    "Security audit: the Automatic Backup check now reads the per-company switch, so it no longer reports backups as disabled when they are on",
+    "Security audit: the TLS Certificate Validity row connects to your public https address (for example through a reverse proxy) and verifies the real certificate and its expiry",
+    "Security audit: 12 new checks - latest backup succeeded, backup file readable, default demo passwords, Super Admin 2FA, browser security headers, update key, free disk space, database link safety, private integration addresses, unused admin accounts, notifications delivered, and server clock and time zone",
+    "Admin Tools \u003e Security: Access Token TTL and Refresh Token TTL are now obeyed at sign-in and refresh (they were saved but ignored; .env values were used)",
+    "The update verification public key is built into the exe by build_embed.ps1, so a new install can verify signed updates without an .env line (an .env value still overrides it)"
   ],
-  "downloadUrl": "https://github.com/virusworld/GateBill-Releases/releases/download/v1.1.9/GateBill.exe",
-  "highlights": "Rebuilt first-run setup wizard, Radius Migration tab, and allowing a local supplier address from the screen",
+  "downloadUrl": "https://github.com/virusworld/GateBill-Releases/releases/download/v1.2.0/GateBill.exe",
+  "highlights": "Rebuilt first-run setup, Radius Migration tab, 12 new security-audit checks with a real certificate check, and the Security tab token lifetimes now obeyed",
   "releaseDate": "2026-12-06",
-  "sha256": "effee128527aea0686739c6d8396115d7fd861b1dab01c6eb44149e78acd1b1b",
-  "signature": "2GFnMFd7EMN1BDeCUK/ifrI0RQLoxjc24unMep/Fhxp91Ivbawjds6xMOTcGopO/GCRUQIbcU07i1scqNSfkBw==",
-  "size": 53893120,
-  "version": "1.1.9"
+  "sha256": "d2b3a25e40f896464ec45259736243d3736fb7f0ce9feca09e5193800aa26e1d",
+  "signature": "3PmX8Hrve0J7ZK7zkYwT/pX+GJzFisQkysTUOn5ngc5okAkIJw6pEPFCgTZ2aj3VSA5qipGQ0cnuInTAnusHAg==",
+  "size": 53967872,
+  "version": "1.2.0"
 }
